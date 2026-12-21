@@ -1,6 +1,6 @@
 [project]
 site_name = "Cybersecurity and the Energy Grid"
-site_url = "https://cyber.visidel.org/"
+site_url = "https://cybergrid.visidel.org/"
 site_description = "Cybersecurity course on smart technologies, distributed energy resources and the power grid."
 repo_url = "https://github.com/ViSiDeL/cyber-grid-curriculum"
 repo_name = "ViSiDeL/cyber-grid-curriculum"

@@ -10,6 +10,7 @@ A course introducing undergraduate-level students and early-career engineers to 
 **PI:** Dr. Olugbemiga A. (Olu) Olatidoye, Professor / Coordinator, DDEP, and Director, ViSiDeL
 
 **Contributing researchers:**
+
 - Nana-Ama Acquah, Office Manager, DDEP, and Program Manager, ViSiDeL
 - Leon Milligan, Research Engineer and Lab Support
 - James Whitfield, Technology and Sustainable Research Engineer, DDEP / ViSiDeL
