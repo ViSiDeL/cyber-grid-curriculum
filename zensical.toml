@@ -1,0 +1,11 @@
+[project]
+site_name = "Cybersecurity and the Energy Grid"
+site_url = "https://cyber.visidel.org/"
+site_description = "Cybersecurity course on smart technologies, distributed energy resources and the power grid."
+repo_url = "https://github.com/ViSiDeL/cyber-grid-curriculum"
+repo_name = "ViSiDeL/cyber-grid-curriculum"
+copyright = "&copy; 2026 Clark Atlanta University. CC BY-NC 4.0."
+nav = [
+  { "Home" = "index.md" },
+  { "Weekly contents" = "weeks.md" },
+]
