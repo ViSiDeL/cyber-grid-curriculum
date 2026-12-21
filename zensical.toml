@@ -7,5 +7,22 @@ repo_name = "ViSiDeL/cyber-grid-curriculum"
 copyright = "&copy; 2026 Clark Atlanta University. CC BY-NC 4.0."
 nav = [
   { "Home" = "index.md" },
-  { "Weekly contents" = "weeks.md" },
+  { "Weekly contents" = [
+    { "Overview" = "weeks.md" },
+    { "1. Energy Grid & DER Foundations" = "weeks/week-01.md" },
+    { "2. Grid Reliability, Fragility & Resilience" = "weeks/week-02.md" },
+    { "3. Grid Modernization & Behind-the-Meter Devices" = "weeks/week-03.md" },
+    { "4. Cybersecurity Fundamentals" = "weeks/week-04.md" },
+    { "5. APIs, Cloud & Data Exposure" = "weeks/week-05.md" },
+    { "6. Residential Systems & Consumer IoT" = "weeks/week-06.md" },
+    { "7. OT, ICS/SCADA & Commercial Systems" = "weeks/week-07.md" },
+    { "8. Supply Chain & Software Attacks" = "weeks/week-08.md" },
+    { "9. Frameworks, Standards, Policy" = "weeks/week-09.md" },
+    { "10. Defense Architecture & Hardening" = "weeks/week-10.md" },
+    { "11. Incident Response & Red/Blue Team" = "weeks/week-11.md" },
+    { "12. Workforce & Emerging Threats" = "weeks/week-12.md" },
+    { "13. Build-A-Grid: Design & Defend" = "weeks/week-13.md" },
+    { "14. Capstone Presentations & Synthesis" = "weeks/week-14.md" },
+  ] },
+  { "Course documents" = "documents.md" },
 ]

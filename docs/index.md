@@ -3,7 +3,7 @@ By researchers at Clark Atlanta University's [Visualization, Simulation, and Des
 
 A course introducing undergraduate-level students and early-career engineers to the world of cybersecurity with a special focus on smart technologies, distributed energy systems, and the power grid.
 
-[Browse the weekly contents](weeks.md) · [Get all files on GitHub](https://github.com/ViSiDeL/cyber-grid-curriculum)
+[Browse the weekly contents](weeks.md) · [Download course files](documents.md) · [View on GitHub](https://github.com/ViSiDeL/cyber-grid-curriculum)
 
 ## Research team
 
